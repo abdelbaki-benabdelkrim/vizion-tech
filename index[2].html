@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="مكتب الخدمات الرقمية والطباعة المتعددة - قورصو، بومرداس. طباعة، خدمات إدارية، عقارات، تعليم، مواعيد، وحلول محلية.">
+  <title>مكتب الخدمات الرقمية والطباعة المتعددة - قورصو</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config={theme:{extend:{fontFamily:{sans:['Tajawal','Arial','sans-serif']}}}}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{font-family:Tajawal,Arial,sans-serif;background:#f7f9fc;color:#172033}
+    .glass{background:rgba(255,255,255,.78);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7)}
+    .hero{background:radial-gradient(circle at 15% 20%,rgba(20,184,166,.28),transparent 30%),radial-gradient(circle at 85% 15%,rgba(59,130,246,.25),transparent 30%),linear-gradient(135deg,#071827,#102a43 55%,#0f766e)}
+    .mesh{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    .float{animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}
+    .pulse-ring{animation:pulseRing 2s infinite}@keyframes pulseRing{0%,100%{box-shadow:0 0 0 0 rgba(20,184,166,.35)}50%{box-shadow:0 0 0 12px rgba(20,184,166,0)}}
+    .service-card{transition:.3s}.service-card:hover{transform:translateY(-7px);box-shadow:0 24px 60px rgba(15,23,42,.12)}
+    .nav-shadow{box-shadow:0 8px 30px rgba(15,23,42,.08)}
+    .toast{animation:toast .35s ease}@keyframes toast{from{transform:translateY(15px);opacity:0}to{transform:none;opacity:1}}
+  </style>
+</head>
+<body>
+<header id="header" class="fixed top-0 inset-x-0 z-50 transition-all">
+  <nav class="max-w-7xl mx-auto px-4 lg:px-6 py-3 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-2xl bg-white/95 shadow-lg flex items-center justify-center overflow-hidden">
+        <img src="assets/logo-placeholder.svg" alt="شعار المكتب" class="w-10 h-10">
+      </div>
+      <div class="hidden sm:block text-white">
+        <div class="font-black leading-tight">مكتب الخدمات الرقمية</div><div class="text-xs opacity-80">والطباعة المتعددة - قورصو</div>
+      </div>
+    </a>
+    <div class="hidden lg:flex items-center gap-6 text-sm font-bold text-white/90">
+      <a href="#services" class="hover:text-white">الخدمات</a><a href="#property" class="hover:text-white">العقارات</a>
+      <a href="#education" class="hover:text-white">التعليم</a><a href="#coordination" class="hover:text-white">التنسيق</a>
+      <a href="#contact" class="hover:text-white">اتصل بنا</a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="admin.html" class="hidden sm:inline-flex px-4 py-2 rounded-xl bg-white/10 border border-white/20 text-white text-sm font-bold hover:bg-white/20">لوحة الإدارة</a>
+      <a href="#request" class="px-4 py-2.5 rounded-xl bg-teal-400 text-slate-950 font-black text-sm hover:bg-teal-300 transition">اطلب خدمتك</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero mesh min-h-[720px] pt-32 pb-20 text-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <div class="inline-flex items-center gap-2 rounded-full px-4 py-2 bg-white/10 border border-white/15 text-sm mb-6">
+        <span class="w-2 h-2 rounded-full bg-teal-300 pulse-ring"></span> منصة خدمات محلية متكاملة في قورصو
+      </div>
+      <h1 class="text-4xl md:text-6xl font-black leading-[1.1]">حلولك الرقمية والإدارية والطباعة والخدمات المتعددة… <span class="text-teal-300">في مكان واحد.</span></h1>
+      <p class="mt-6 text-lg text-white/75 max-w-xl leading-8">من الطباعة والتصميم إلى العقارات والتعليم وتنسيق المواعيد والخدمات المحلية. أرسل طلبك، ونحن نتولى التنسيق معك.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#request" class="px-6 py-3.5 rounded-2xl bg-teal-400 text-slate-950 font-black shadow-xl hover:scale-[1.02] transition">🚀 ابدأ طلباً الآن</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://goo.gl/maps/Q4rUs1BiNwrnQQyb8?g_st=ac" class="px-6 py-3.5 rounded-2xl glass text-white font-bold hover:bg-white/20 transition">📍 موقع المكتب</a>
+      </div>
+      <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/70">
+        <span>📞 0542378394</span><span>📞 0774642600</span><span>✉️ abdelbakibenabdelkrim@gmail.com</span>
+      </div>
+    </div>
+    <div class="reveal relative">
+      <div class="absolute -inset-6 bg-teal-300/10 blur-3xl rounded-full"></div>
+      <div class="relative glass rounded-[2rem] p-5 shadow-2xl float">
+        <img src="assets/storefront-placeholder.svg" alt="واجهة المكتب" class="w-full rounded-[1.4rem] aspect-[4/3] object-cover">
+        <div class="grid grid-cols-2 gap-3 mt-4">
+          <div class="rounded-2xl bg-white/80 text-slate-900 p-4"><div class="text-2xl">🖨️</div><b>طباعة وتصميم</b><p class="text-xs text-slate-500 mt-1">بطاقات، Flyers، Stickers</p></div>
+          <div class="rounded-2xl bg-white/80 text-slate-900 p-4"><div class="text-2xl">🏠</div><b>عقارات</b><p class="text-xs text-slate-500 mt-1">شراء وكراء وتنسيق</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white border-b">
+<div class="max-w-7xl mx-auto px-4 lg:px-6 py-5 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 text-center text-sm font-bold">
+  <a href="#printing" class="p-3 rounded-xl hover:bg-slate-50">🖨️ الطباعة</a><a href="#services" class="p-3 rounded-xl hover:bg-slate-50">📄 الوثائق</a>
+  <a href="#property" class="p-3 rounded-xl hover:bg-slate-50">🏠 العقارات</a><a href="#education" class="p-3 rounded-xl hover:bg-slate-50">🎓 التعليم</a>
+  <a href="#medical" class="p-3 rounded-xl hover:bg-slate-50">🩺 المواعيد</a><a href="#coordination" class="p-3 rounded-xl hover:bg-slate-50">🔧 الحرف</a>
+  <a href="#travel" class="p-3 rounded-xl hover:bg-slate-50">✈️ السفر</a><a href="#request" class="p-3 rounded-xl bg-slate-900 text-white">⚡ طلب سريع</a>
+</div>
+</section>
+
+<section id="services" class="py-24">
+<div class="max-w-7xl mx-auto px-4 lg:px-6">
+  <div class="reveal max-w-2xl"><span class="text-teal-600 font-black">SERVICES HUB</span><h2 class="text-3xl md:text-5xl font-black mt-2">خدمات كثيرة، تجربة واحدة بسيطة</h2><p class="text-slate-500 mt-4 leading-8">اختر الخدمة أو أرسل طلباً عاماً وسيتواصل معك المكتب لتحديد التفاصيل.</p></div>
+  <div id="serviceGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10"></div>
+</div>
+</section>
+
+<section id="printing" class="py-24 bg-slate-950 text-white">
+<div class="max-w-7xl mx-auto px-4 lg:px-6">
+<div class="reveal flex flex-col md:flex-row justify-between gap-5"><div><span class="text-teal-300 font-black">PRINT & DESIGN</span><h2 class="text-3xl md:text-5xl font-black mt-2">الطباعة والتصميم والهوية البصرية</h2></div><p class="max-w-xl text-white/60 leading-8">حلول للمحلات والمشاريع والأعراس والمناسبات، مع إمكانية رفع الصور والملاحظات عند طلب الخدمة.</p></div>
+<div class="grid md:grid-cols-4 gap-5 mt-10">
+  <div class="rounded-3xl overflow-hidden bg-white/5 border border-white/10"><img src="assets/card-placeholder.svg" class="w-full aspect-[4/3] object-cover"><div class="p-5"><b>Cartes Visites</b><p class="text-sm text-white/60 mt-2">بطاقات عمل احترافية</p></div></div>
+  <div class="rounded-3xl overflow-hidden bg-white/5 border border-white/10"><img src="assets/flyer-placeholder.svg" class="w-full aspect-[4/3] object-cover"><div class="p-5"><b>Flyers</b><p class="text-sm text-white/60 mt-2">منشورات وإعلانات</p></div></div>
+  <div class="rounded-3xl overflow-hidden bg-white/5 border border-white/10"><img src="assets/sticker-placeholder.svg" class="w-full aspect-[4/3] object-cover"><div class="p-5"><b>Stickers</b><p class="text-sm text-white/60 mt-2">ملصقات المنتجات والمناسبات</p></div></div>
+  <div class="rounded-3xl overflow-hidden bg-white/5 border border-white/10"><img src="assets/wedding-placeholder.svg" class="w-full aspect-[4/3] object-cover"><div class="p-5"><b>توزيعات العروس</b><p class="text-sm text-white/60 mt-2">دعوات وتوزيعات وتغليف</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="property" class="py-24">
+<div class="max-w-7xl mx-auto px-4 lg:px-6 grid lg:grid-cols-2 gap-12 items-center">
+<div class="reveal"><span class="text-teal-600 font-black">PROPERTY CONNECT</span><h2 class="text-3xl md:text-5xl font-black mt-2">نبحث لك عن عقار مناسب في قورصو وبومرداس</h2><p class="mt-5 text-slate-500 leading-8">أرسل مواصفات العقار الذي تبحث عنه، ويتولى المكتب تنسيق الطلب مع الوسيط المناسب. كما يمكن لأصحاب العقارات إرسال بيانات عروضهم.</p>
+<div class="flex flex-wrap gap-3 mt-7"><button onclick="openModal('propertyBuyer')" class="px-5 py-3 rounded-2xl bg-slate-900 text-white font-bold">🏠 أبحث عن عقار</button><button onclick="openModal('propertyOwner')" class="px-5 py-3 rounded-2xl bg-teal-50 text-teal-800 font-bold">📌 أعرض عقاري</button></div></div>
+<div class="reveal grid grid-cols-2 gap-4">
+<div class="rounded-3xl bg-white p-6 shadow-xl border"><div class="text-4xl">🏠</div><b class="block mt-5">شراء</b><p class="text-sm text-slate-500 mt-2">شقق، منازل، محلات، أراضٍ</p></div>
+<div class="rounded-3xl bg-white p-6 shadow-xl border"><div class="text-4xl">🔑</div><b class="block mt-5">كراء</b><p class="text-sm text-slate-500 mt-2">سكني وتجاري</p></div>
+<div class="rounded-3xl bg-white p-6 shadow-xl border"><div class="text-4xl">🤝</div><b class="block mt-5">وسيط منظم</b><p class="text-sm text-slate-500 mt-2">إسناد الطلب من لوحة الإدارة</p></div>
+<div class="rounded-3xl bg-white p-6 shadow-xl border"><div class="text-4xl">📸</div><b class="block mt-5">صور العقار</b><p class="text-sm text-slate-500 mt-2">إرفاق صور ومواصفات</p></div>
+</div></div>
+</section>
+
+<section id="education" class="py-24 bg-teal-50">
+<div class="max-w-7xl mx-auto px-4 lg:px-6">
+<div class="reveal text-center max-w-3xl mx-auto"><span class="text-teal-700 font-black">EDU SUPPORT</span><h2 class="text-3xl md:text-5xl font-black mt-2">مرافقة التلميذ والأسرة</h2><p class="text-slate-600 mt-4 leading-8">من تنظيم دروس الدعم إلى متابعة التلميذ والكتب والمراجع، مع تنسيق عملي بين الأسرة والمدرسين.</p></div>
+<div class="grid md:grid-cols-4 gap-5 mt-10">
+<div class="bg-white rounded-3xl p-6 shadow-sm"><span class="text-4xl">📚</span><h3 class="font-black mt-5">متابعة التلاميذ</h3><p class="text-sm text-slate-500 mt-2">خطة متابعة وتقارير للأسرة.</p></div>
+<div class="bg-white rounded-3xl p-6 shadow-sm"><span class="text-4xl">👨‍🏫</span><h3 class="font-black mt-5">دروس دعم</h3><p class="text-sm text-slate-500 mt-2">تنسيق المدرس والمادة والمستوى.</p></div>
+<div class="bg-white rounded-3xl p-6 shadow-sm"><span class="text-4xl">📖</span><h3 class="font-black mt-5">كتب ومراجع</h3><p class="text-sm text-slate-500 mt-2">عرض الكتب التعليمية والمراجعة.</p></div>
+<div class="bg-white rounded-3xl p-6 shadow-sm"><span class="text-4xl">🧠</span><h3 class="font-black mt-5">تحسين المستوى</h3><p class="text-sm text-slate-500 mt-2">تحديد الصعوبات وبناء برنامج متابعة.</p></div>
+</div>
+<div class="text-center mt-8"><button onclick="openModal('education')" class="px-6 py-3 rounded-2xl bg-slate-900 text-white font-bold">اطلب مرافقة تعليمية</button></div>
+</div>
+</section>
+
+<section id="coordination" class="py-24">
+<div class="max-w-7xl mx-auto px-4 lg:px-6">
+<div class="reveal"><span class="text-teal-600 font-black">LOCAL CONNECT</span><h2 class="text-3xl md:text-5xl font-black mt-2">تنسيق النقل والحرف والخدمات المنزلية</h2><p class="text-slate-500 mt-4 max-w-3xl leading-8">نظمنا الخدمة لتسهيل الوصول إلى مقدم الخدمة المناسب، مع توثيق بيانات الطلب وتقييم الخدمة بعد الإنجاز.</p></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-6 gap-4 mt-10">
+<div class="p-6 bg-white border rounded-3xl">🚚<b class="block mt-3">نقل</b></div><div class="p-6 bg-white border rounded-3xl">🔧<b class="block mt-3">سباكة</b></div><div class="p-6 bg-white border rounded-3xl">⚡<b class="block mt-3">كهرباء</b></div><div class="p-6 bg-white border rounded-3xl">🎨<b class="block mt-3">دهان</b></div><div class="p-6 bg-white border rounded-3xl">❄️<b class="block mt-3">تبريد</b></div><div class="p-6 bg-white border rounded-3xl">🧹<b class="block mt-3">تنظيف</b></div>
+</div>
+<div class="mt-8 flex flex-wrap gap-3"><button onclick="openModal('provider')" class="px-5 py-3 rounded-2xl bg-slate-900 text-white font-bold">أنا مقدم خدمة</button><button onclick="openModal('localService')" class="px-5 py-3 rounded-2xl bg-teal-50 text-teal-800 font-bold">أطلب خدمة</button></div>
+</div>
+</section>
+
+<section id="medical" class="py-24 bg-slate-100">
+<div class="max-w-7xl mx-auto px-4 lg:px-6 grid lg:grid-cols-2 gap-10 items-center">
+<div class="reveal"><span class="text-teal-600 font-black">MEDICAL COORDINATION</span><h2 class="text-3xl md:text-5xl font-black mt-2">تنظيم الأدوار والمواعيد الطبية</h2><p class="mt-5 text-slate-600 leading-8">خدمة تنسيق وتنظيم فقط: يرسل المريض طلبه، ويتولى المكتب التواصل والتنظيم مع الطبيب أو العيادة. لا يقدم الموقع تشخيصاً أو استشارة طبية.</p><button onclick="openModal('medical')" class="mt-7 px-6 py-3 rounded-2xl bg-slate-900 text-white font-bold">🩺 اطلب موعداً</button></div>
+<div class="bg-white rounded-[2rem] p-8 shadow-xl"><div class="flex items-center gap-4"><div class="w-14 h-14 rounded-2xl bg-teal-100 flex items-center justify-center text-3xl">🩺</div><div><b>طلب موعد</b><p class="text-sm text-slate-500">التخصص، الطبيب، اليوم والوقت المناسب</p></div></div><div class="grid grid-cols-2 gap-3 mt-7"><div class="rounded-2xl bg-slate-50 p-4">1️⃣ طلب جديد</div><div class="rounded-2xl bg-slate-50 p-4">2️⃣ تنسيق</div><div class="rounded-2xl bg-slate-50 p-4">3️⃣ تأكيد</div><div class="rounded-2xl bg-slate-50 p-4">4️⃣ متابعة</div></div></div>
+</div>
+</section>
+
+<section id="travel" class="py-24">
+<div class="max-w-7xl mx-auto px-4 lg:px-6"><div class="reveal"><span class="text-teal-600 font-black">TRAVEL & ADMIN</span><h2 class="text-3xl md:text-5xl font-black mt-2">السفر والفيزا والخدمات الرقمية</h2></div>
+<div class="grid md:grid-cols-3 gap-5 mt-10">
+<div class="rounded-3xl border bg-white p-6"><span class="text-4xl">✈️</span><h3 class="font-black text-xl mt-5">الحج والعمرة والفيزا</h3><p class="text-slate-500 mt-2">تنسيق التسجيلات والحجوزات وتجهيز الملفات.</p></div>
+<div class="rounded-3xl border bg-white p-6"><span class="text-4xl">🪪</span><h3 class="font-black text-xl mt-5">الحالة المدنية</h3><p class="text-slate-500 mt-2">الوصول إلى الخدمة الرسمية.</p><a target="_blank" rel="noopener noreferrer" href="https://etatcivil.interieur.gov.dz" class="inline-block mt-4 text-teal-700 font-bold">فتح الموقع الرسمي ↗</a></div>
+<div class="rounded-3xl border bg-white p-6"><span class="text-4xl">⚖️</span><h3 class="font-black text-xl mt-5">السوابق العدلية</h3><p class="text-slate-500 mt-2">الوصول إلى منصة وزارة العدل.</p><a target="_blank" rel="noopener noreferrer" href="https://casier.mjustice.dz" class="inline-block mt-4 text-teal-700 font-bold">فتح الموقع الرسمي ↗</a></div>
+</div></div>
+</section>
+
+<section id="request" class="py-24 bg-slate-950 text-white">
+<div class="max-w-5xl mx-auto px-4 lg:px-6">
+<div class="reveal text-center"><span class="text-teal-300 font-black">QUICK REQUEST</span><h2 class="text-3xl md:text-5xl font-black mt-2">اطلب خدمتك الآن</h2><p class="text-white/60 mt-4">اكتب التفاصيل وسنحوّل طلبك إلى رسالة منظمة عبر WhatsApp.</p></div>
+<form id="requestForm" class="mt-10 bg-white/5 border border-white/10 rounded-[2rem] p-6 md:p-8 grid md:grid-cols-2 gap-5">
+<input required name="name" placeholder="الاسم الكامل" class="field">
+<input required name="phone" placeholder="رقم الهاتف" class="field">
+<select required name="service" class="field"><option value="">اختر نوع الخدمة</option><option>طباعة وتصميم</option><option>بحوث ومذكرات</option><option>وثائق إدارية</option><option>عقارات</option><option>تعليم ودروس دعم</option><option>موعد طبي</option><option>نقل أو سباكة أو كهرباء</option><option>فيزا وحج وعمرة</option><option>أخرى</option></select>
+<input name="city" placeholder="البلدية / المنطقة" class="field">
+<textarea required name="details" rows="5" placeholder="اكتب تفاصيل طلبك..." class="field md:col-span-2"></textarea>
+<input name="file" type="file" class="field md:col-span-2" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+<div class="md:col-span-2 flex flex-wrap gap-3 justify-center"><button class="px-7 py-3.5 rounded-2xl bg-teal-400 text-slate-950 font-black" type="submit">💬 إرسال عبر WhatsApp</button><button type="button" onclick="sendEmail()" class="px-7 py-3.5 rounded-2xl bg-white/10 border border-white/10 font-bold">📧 إرسال بالبريد</button></div>
+</form>
+</div></section>
+</main>
+
+<footer id="contact" class="bg-slate-900 text-white py-14">
+<div class="max-w-7xl mx-auto px-4 lg:px-6 grid md:grid-cols-4 gap-10">
+<div><img src="assets/logo-placeholder.svg" class="w-16 h-16 bg-white rounded-2xl p-2"><h3 class="font-black text-xl mt-4">مكتب الخدمات الرقمية والطباعة المتعددة</h3><p class="text-white/55 mt-3 leading-7">قورصو - ولاية بومرداس - الجزائر</p></div>
+<div><h4 class="font-black">تواصل</h4><p class="mt-4 text-white/70">0542378394</p><p class="mt-2 text-white/70">0774642600</p><p class="mt-2 text-white/70 break-all">abdelbakibenabdelkrim@gmail.com</p></div>
+<div><h4 class="font-black">روابط</h4><div class="mt-4 space-y-2 text-white/70"><a href="#services" class="block hover:text-white">الخدمات</a><a href="#property" class="block hover:text-white">العقارات</a><a href="#education" class="block hover:text-white">التعليم</a><a href="#request" class="block hover:text-white">طلب خدمة</a></div></div>
+<div><h4 class="font-black">الموقع</h4><a target="_blank" rel="noopener noreferrer" href="https://goo.gl/maps/Q4rUs1BiNwrnQQyb8?g_st=ac" class="mt-4 inline-block px-5 py-3 rounded-2xl bg-teal-400 text-slate-950 font-bold">📍 افتح Google Maps</a></div>
+</div><div class="max-w-7xl mx-auto px-4 lg:px-6 border-t border-white/10 mt-10 pt-6 text-center text-xs text-white/40">© 2026 مكتب الخدمات الرقمية والطباعة المتعددة - قورصو. جميع الحقوق محفوظة.</div>
+</footer>
+
+<a href="https://wa.me/213542378394?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8" target="_blank" rel="noopener noreferrer" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-green-500 text-white flex items-center justify-center text-2xl shadow-2xl pulse-ring">✆</a>
+
+<div id="modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-950/70">
+<div class="bg-white rounded-[2rem] w-full max-w-2xl max-h-[90vh] overflow-auto p-6 md:p-8 relative">
+<button onclick="closeModal()" class="absolute top-4 left-4 w-10 h-10 rounded-full bg-slate-100">✕</button>
+<h3 id="modalTitle" class="text-2xl font-black"></h3><p id="modalDesc" class="text-slate-500 mt-2"></p>
+<form id="modalForm" class="grid md:grid-cols-2 gap-4 mt-6"></form>
+</div></div>
+<div id="toast" class="fixed bottom-5 right-5 z-[200] hidden bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl"></div>
+
+<script src="assets/app.js"></script>
+</body></html>
